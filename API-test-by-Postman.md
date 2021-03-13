@@ -1,6 +1,6 @@
 # 1. Intro
 
-### 1.1 Install & start the server
+### 1.1. Install & start the server
 
 Before testing, you have to start the server, and please refer to [INSTALL](https://github.com/ComPlat/chem-spectra-app/blob/master/INSTALL.md) from __section 1.1 to 1.5__. During development, you could just start the server using:
 
@@ -8,7 +8,7 @@ Before testing, you have to start the server, and please refer to [INSTALL](http
 $ export FLASK_APP=chem_spectra && export FLASK_ENV=development && flask run --host=0.0.0.0 --port=3007
 ```
 
-### Postman usage
+### 1.2. Postman usage
 
 API can be tested via [Postman](https://www.postman.com/), and here is the latest link to get the shared data.
 
