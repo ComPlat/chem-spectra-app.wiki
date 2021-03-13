@@ -12,7 +12,7 @@ API can be tested via [Postman](https://www.postman.com/), and here is the lates
 $ https://www.getpostman.com/collections/94ab4e67178d67250665
 ```
 
-If you encounter any problem, please check URL, port in the Postman which are the same as the running server. Meanwhile, the above postman-share link will be updated, and please make sure you are using the one as above.
+If you encounter any problem, please check __URL, port__ in the Postman which are the same as the running server. Meanwhile, the above postman link will be updated, and _please make sure you are using the one as above_.
 
 
 
